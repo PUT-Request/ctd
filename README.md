@@ -208,3 +208,7 @@ internal/core/      base prep · containers · seatbelt profiles · shares ·
                     DNS bridge · rlimits/privdrop · disk quota · audit suite · templates
 internal/api/       command bus · HTTP JSON · socket RPC (streaming attach) · client
 ```
+
+## License
+
+New license grants for original, owner-controlled material are under **MITNC Strict (Zenith Source-Available No-Claude License, v1.0)**. See [LICENSE](LICENSE). This is source-available, not open source. Prior grants and third-party licenses remain unaffected.
